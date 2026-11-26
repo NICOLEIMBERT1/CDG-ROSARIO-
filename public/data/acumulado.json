@@ -2,7 +2,7 @@
  "meta": {
   "moneda": "ARS",
   "criterio_signos": "ingresos y costos positivos",
-  "actualizado": "2026-10-15T18:28:59",
+  "actualizado": "2026-11-26T16:30:49",
   "formato": 2,
   "gerencias": {
    "N": "Operaciones / Juego Tradicional",
@@ -30416,334 +30416,3617 @@
      }
     }
    }
-  }
- },
- "acumulado_anual": {
-  "2026": {
-   "hasta": "2026-09",
-   "unidades": {
+  },
+  "2026-10": {
+   "resultado": {
     "AA&BB": {
      "subunidades": {
       "360 Express": {
-       "ingresos": 351127035.78,
-       "costos_fijos": 21918881.490000002,
-       "costos_variables": 128608593.99999999,
-       "personal": 171319622.08999997,
-       "costos": 150527475.49,
-       "ebitda": 29279938.200000003,
+       "ingresos": 45095290.65,
+       "costos_fijos": 1875736.6499999997,
+       "costos_variables": 19489532.17,
+       "personal": 17940836.62,
+       "costos": 21365268.82,
+       "ebitda": 5789185.209999997,
        "estructura": 0.0,
-       "ebitda_final": 29279938.200000003
+       "ebitda_final": 5789185.209999997
       },
       "Circus": {
-       "ingresos": 253750832.07000005,
-       "costos_fijos": 19254725.299999997,
-       "costos_variables": 95328241.41,
-       "personal": 153789755.59,
-       "costos": 114582966.71,
-       "ebitda": -14621890.229999993,
+       "ingresos": 27256857.470000003,
+       "costos_fijos": 1697691.3900000001,
+       "costos_variables": 11373679.77,
+       "personal": 18600928.39,
+       "costos": 13071371.16,
+       "ebitda": -4415442.079999998,
        "estructura": 0.0,
-       "ebitda_final": -14621890.229999993
+       "ebitda_final": -4415442.079999998
       },
       "Comedor Personal": {
-       "ingresos": 0.009999999922001734,
-       "costos_fijos": 0.07999999920139089,
-       "costos_variables": 2277798.2099999962,
-       "personal": 0.09999997913837433,
-       "costos": 2277798.2899999954,
-       "ebitda": -2277798.3799999747,
+       "ingresos": -0.009999999951105565,
+       "costos_fijos": -0.02000000060070306,
+       "costos_variables": -0.019999999552965164,
+       "personal": 0.019999980926513672,
+       "costos": -0.040000000153668225,
+       "ebitda": 0.010000019276048988,
        "estructura": 0.0,
-       "ebitda_final": -2277798.3799999747
+       "ebitda_final": 0.010000019276048988
       },
       "Generico AA&BB Casino": {
        "ingresos": 0.0,
-       "costos_fijos": 1.4500000020489097,
-       "costos_variables": 16298.749999999069,
-       "personal": 8.179999962449074,
-       "costos": 16300.200000001118,
-       "ebitda": -16308.379999963567,
+       "costos_fijos": -0.059999994933605194,
+       "costos_variables": 3.725290298461914e-09,
+       "personal": -7.450580596923828e-09,
+       "costos": -0.059999991208314896,
+       "ebitda": 0.05999999865889549,
        "estructura": 0.0,
-       "ebitda_final": -16308.379999963567
+       "ebitda_final": 0.05999999865889549
       },
       "Generico AA&BB Complejo": {
        "ingresos": 0.0,
-       "costos_fijos": -0.2699999929172918,
-       "costos_variables": 205098.82000000332,
+       "costos_fijos": 0.029999998165294528,
+       "costos_variables": -0.009999997913837433,
        "personal": 0.0,
-       "costos": 205098.5500000104,
-       "ebitda": -205098.5500000104,
+       "costos": 0.020000000251457095,
+       "ebitda": -0.020000000251457095,
        "estructura": 0.0,
-       "ebitda_final": -205098.5500000104
+       "ebitda_final": -0.020000000251457095
       },
       "Hamelin": {
-       "ingresos": 1075037521.14,
-       "costos_fijos": 78012498.2,
-       "costos_variables": 379842921.81000006,
-       "personal": 924360463.84,
-       "costos": 457855420.01,
-       "ebitda": -307178362.71000004,
+       "ingresos": 133934471.28,
+       "costos_fijos": 8486570.24,
+       "costos_variables": 51715386.6,
+       "personal": 125532023.27000001,
+       "costos": 60201956.84,
+       "ebitda": -51799508.83000001,
        "estructura": 0.0,
-       "ebitda_final": -307178362.71000004
+       "ebitda_final": -51799508.83000001
       },
       "Jarana": {
-       "ingresos": 418354799.61,
-       "costos_fijos": 30690416.490000002,
-       "costos_variables": 126064763.08,
-       "personal": 207317413.87,
-       "costos": 156755179.57000002,
-       "ebitda": 54282206.17,
+       "ingresos": 52162606.54,
+       "costos_fijos": 3152560.7399999998,
+       "costos_variables": 15002960.719999999,
+       "personal": 27463557.549999997,
+       "costos": 18155521.459999997,
+       "ebitda": 6543527.530000001,
        "estructura": 0.0,
-       "ebitda_final": 54282206.17
+       "ebitda_final": 6543527.530000001
       },
       "Remember": {
-       "ingresos": 1141198846.2,
-       "costos_fijos": 85484372.09,
-       "costos_variables": 377904615.42999995,
-       "personal": 1122168468.3400002,
-       "costos": 463388987.52,
-       "ebitda": -444358609.6599999,
+       "ingresos": 157878910.86,
+       "costos_fijos": 8740101.520000001,
+       "costos_variables": 56095184.89,
+       "personal": 150057839.75,
+       "costos": 64835286.410000004,
+       "ebitda": -57014215.29999998,
        "estructura": 0.0,
-       "ebitda_final": -444358609.6599999
+       "ebitda_final": -57014215.29999998
       },
       "Site Vip": {
-       "ingresos": 296216553.05,
-       "costos_fijos": 17517618.180000003,
-       "costos_variables": 83612588.56,
-       "personal": 257304151.76,
-       "costos": 101130206.74,
-       "ebitda": -62217805.45,
+       "ingresos": 33165419.119999997,
+       "costos_fijos": 1523772.9499999997,
+       "costos_variables": 9279635.899999999,
+       "personal": 31756284.370000005,
+       "costos": 10803408.849999998,
+       "ebitda": -9394274.100000005,
        "estructura": 0.0,
-       "ebitda_final": -62217805.45
+       "ebitda_final": -9394274.100000005
       },
       "Vip Slot": {
-       "ingresos": 406066543.56,
-       "costos_fijos": 31398253.020000003,
-       "costos_variables": 121789903.40000002,
-       "personal": 371286900.65999997,
-       "costos": 153188156.42000002,
-       "ebitda": -118408513.52000001,
+       "ingresos": 64917425.08,
+       "costos_fijos": 3146847.5200000005,
+       "costos_variables": 18419251.39,
+       "personal": 45890739.72,
+       "costos": 21566098.91,
+       "ebitda": -2539413.549999997,
        "estructura": 0.0,
-       "ebitda_final": -118408513.52000001
+       "ebitda_final": -2539413.549999997
       }
      },
      "total": {
-      "ingresos": 3941752131.4199996,
-      "costos_fijos": 284276766.03000003,
-      "costos_variables": 1315650823.47,
-      "personal": 3207546784.43,
-      "costos": 1599927589.5,
-      "ebitda": -865722242.5099999,
+      "ingresos": 514410980.99,
+      "costos_fijos": 28623280.960000005,
+      "costos_variables": 181375631.41,
+      "personal": 417242209.69,
+      "costos": 209998912.37,
+      "ebitda": -112830141.06999998,
       "estructura": 0.0,
-      "ebitda_final": -865722242.5099999
+      "ebitda_final": -112830141.06999998
      }
     },
     "Casino": {
      "subunidades": {
       "Bingo": {
-       "ingresos": 81573750.0,
-       "costos_fijos": 28171574.03,
-       "costos_variables": 78870978.96000001,
-       "personal": 28743539.65,
-       "costos": 107042552.99,
-       "ebitda": -54212342.64,
-       "estructura": 4254086.547264124,
-       "ebitda_final": -58466429.18726412
+       "ingresos": 8764200.0,
+       "costos_fijos": 3150578.82,
+       "costos_variables": 8580462.36,
+       "personal": 3617722.7,
+       "costos": 11731041.18,
+       "ebitda": -6584563.88,
+       "estructura": 439789.7203418409,
+       "ebitda_final": -7024353.600341841
       },
       "Mesas": {
-       "ingresos": 18220516147.38,
-       "costos_fijos": 1061130312.5841327,
-       "costos_variables": 7093054667.60866,
-       "personal": 10486938579.305887,
-       "costos": 8154184980.192791,
-       "ebitda": -420607412.1186801,
-       "estructura": 950998837.6977541,
-       "ebitda_final": -1371606249.8164341
+       "ingresos": 2246934678.15,
+       "costos_fijos": 113146168.00707392,
+       "costos_variables": 854700531.1673863,
+       "personal": 1217194614.6455398,
+       "costos": 967846699.1744602,
+       "ebitda": 61893364.33000016,
+       "estructura": 112751737.03589292,
+       "ebitda_final": -50858372.70589276
       },
       "Poker": {
-       "ingresos": 560515748.75,
-       "costos_fijos": 144119060.11,
-       "costos_variables": 168501716.19,
-       "personal": 245216924.55999997,
-       "costos": 312620776.3,
-       "ebitda": 2678047.890000006,
-       "estructura": 28323068.052328467,
-       "ebitda_final": -25645020.16232847
+       "ingresos": 33824875.0,
+       "costos_fijos": 19713639.740000002,
+       "costos_variables": 12240080.47,
+       "personal": 18029752.050000004,
+       "costos": 31953720.21,
+       "ebitda": -16158597.260000005,
+       "estructura": 1697340.5806403009,
+       "ebitda_final": -17855937.840640306
       },
       "Slots": {
-       "ingresos": 78339877504.96,
-       "costos_fijos": 8152219171.725776,
-       "costos_variables": 35996376414.41143,
-       "personal": 22242544921.254112,
-       "costos": 44148595586.1372,
-       "ebitda": 11948736997.56868,
-       "estructura": 4089378456.7026525,
-       "ebitda_final": 7859358540.866024
+       "ingresos": 9921172596.73,
+       "costos_fijos": 843901440.082926,
+       "costos_variables": 4529947612.962614,
+       "personal": 2628736390.54446,
+       "costos": 5373849053.04554,
+       "ebitda": 1918587153.1399999,
+       "estructura": 497846890.9631251,
+       "ebitda_final": 1420740262.1768746
       }
      },
      "total": {
-      "ingresos": 97202483151.09,
-      "costos_fijos": 9385640118.44991,
-      "costos_variables": 43336803777.17009,
-      "personal": 33003443964.770004,
-      "costos": 52722443895.619995,
-      "ebitda": 11476595290.699997,
-      "estructura": 5072954448.999999,
-      "ebitda_final": 6403640841.699998
+      "ingresos": 12210696349.88,
+      "costos_fijos": 979911826.65,
+      "costos_variables": 5405468686.96,
+      "personal": 3867578479.9399996,
+      "costos": 6385380513.61,
+      "ebitda": 1957737356.33,
+      "estructura": 612735758.3000002,
+      "ebitda_final": 1345001598.0299997
      }
     },
     "Casino Online": {
      "subunidades": {
       "Casino Online y Deportivas": {
-       "ingresos": 62656996659.020004,
-       "costos_fijos": 4691296488.76,
-       "costos_variables": 43276239277.91,
-       "personal": 1836506104.51,
-       "costos": 47967535766.67,
-       "ebitda": 12852954787.84,
+       "ingresos": 8285887995.380001,
+       "costos_fijos": 624813551.4100001,
+       "costos_variables": 5710946999.21,
+       "personal": 233555445.14,
+       "costos": 6335760550.62,
+       "ebitda": 1716571999.6200013,
        "estructura": 0.0,
-       "ebitda_final": 12852954787.84
+       "ebitda_final": 1716571999.6200013
       },
       "Poker Online": {
-       "ingresos": 1001982155.3000001,
-       "costos_fijos": 62523402.080000006,
-       "costos_variables": 714056715.6299999,
-       "personal": 207090410.26000002,
-       "costos": 776580117.7099999,
-       "ebitda": 18311627.329999994,
+       "ingresos": 127742916.14,
+       "costos_fijos": 6133043.520000001,
+       "costos_variables": 91058484.76,
+       "personal": 25600085.8,
+       "costos": 97191528.28,
+       "ebitda": 4951302.059999999,
        "estructura": 0.0,
-       "ebitda_final": 18311627.329999994
+       "ebitda_final": 4951302.059999999
       }
      },
      "total": {
-      "ingresos": 63658978814.31999,
-      "costos_fijos": 4753819890.84,
-      "costos_variables": 43990295993.54,
-      "personal": 2043596514.77,
-      "costos": 48744115884.380005,
-      "ebitda": 12871266415.170002,
+      "ingresos": 8413630911.520001,
+      "costos_fijos": 630946594.9300001,
+      "costos_variables": 5802005483.97,
+      "personal": 259155530.94,
+      "costos": 6432952078.9,
+      "ebitda": 1721523301.6800013,
       "estructura": 0.0,
-      "ebitda_final": 12871266415.170002
+      "ebitda_final": 1721523301.6800013
      }
     },
     "Hotel": {
      "subunidades": {
       "AA&BB Hotel": {
-       "ingresos": 871158263.15,
-       "costos_fijos": 138921971.85,
-       "costos_variables": 357069986.53000003,
-       "personal": 608620827.63,
-       "costos": 495991958.38000005,
-       "ebitda": -233454522.85999998,
+       "ingresos": 126527725.21000001,
+       "costos_fijos": 14038187.780000001,
+       "costos_variables": 49516937.53,
+       "personal": 94743730.82,
+       "costos": 63555125.31,
+       "ebitda": -31771130.919999987,
        "estructura": 0.0,
-       "ebitda_final": -233454522.85999998
+       "ebitda_final": -31771130.919999987
       },
       "Alojamiento": {
-       "ingresos": 3389674475.94,
-       "costos_fijos": 880097394.0700002,
-       "costos_variables": 689716517.78,
-       "personal": 2205160315.06,
-       "costos": 1569813911.8500001,
-       "ebitda": -385299750.9699998,
+       "ingresos": 470249234.8899999,
+       "costos_fijos": 88970904.78,
+       "costos_variables": 87240012.24,
+       "personal": 293004392.82,
+       "costos": 176210917.01999998,
+       "ebitda": 1033925.0499999523,
        "estructura": 0.0,
-       "ebitda_final": -385299750.9699998
+       "ebitda_final": 1033925.0499999523
       },
       "Salones": {
-       "ingresos": 1876246554.25,
-       "costos_fijos": 255154030.83,
-       "costos_variables": 585190132.19,
-       "personal": 626377421.4100001,
-       "costos": 840344163.0200001,
-       "ebitda": 409524969.81999993,
+       "ingresos": 305086905.62,
+       "costos_fijos": 22843189.86,
+       "costos_variables": 123986479.21,
+       "personal": 54576390.679999985,
+       "costos": 146829669.07,
+       "ebitda": 103680845.87000003,
        "estructura": 0.0,
-       "ebitda_final": 409524969.81999993
+       "ebitda_final": 103680845.87000003
       }
      },
      "total": {
-      "ingresos": 6137079293.34,
-      "costos_fijos": 1274173396.75,
-      "costos_variables": 1631976636.5,
-      "personal": 3440158564.1,
-      "costos": 2906150033.25,
-      "ebitda": -209229304.00999984,
+      "ingresos": 901863865.7199999,
+      "costos_fijos": 125852282.42,
+      "costos_variables": 260743428.98,
+      "personal": 442324514.32,
+      "costos": 386595711.4,
+      "ebitda": 72943640.0,
       "estructura": 0.0,
-      "ebitda_final": -209229304.00999984
+      "ebitda_final": 72943640.0
      }
     },
     "Otros Negocios": {
      "subunidades": {
       "Alquileres Locales": {
-       "ingresos": 243133985.0,
-       "costos_fijos": 334603475.88,
-       "costos_variables": 15268539.89,
+       "ingresos": 26578779.630000003,
+       "costos_fijos": 39947143.01,
+       "costos_variables": 1621937.14,
        "personal": 0.0,
-       "costos": 349872015.77,
-       "ebitda": -106738030.77,
+       "costos": 41569080.15,
+       "ebitda": -14990300.519999996,
        "estructura": 0.0,
-       "ebitda_final": -106738030.77
+       "ebitda_final": -14990300.519999996
       },
       "Shows": {
        "ingresos": 0.0,
-       "costos_fijos": 4.656612873077393e-10,
-       "costos_variables": -4.1109160520136356e-10,
+       "costos_fijos": 0.0,
+       "costos_variables": 5.820766091346741e-11,
        "personal": 0.0,
-       "costos": 5.4569682106375694e-11,
-       "ebitda": -5.4569682106375694e-11,
+       "costos": 5.820766091346741e-11,
+       "ebitda": -5.820766091346741e-11,
        "estructura": 0.0,
-       "ebitda_final": -5.4569682106375694e-11
+       "ebitda_final": -5.820766091346741e-11
       }
      },
      "total": {
-      "ingresos": 243133985.0,
-      "costos_fijos": 334603475.88,
-      "costos_variables": 15268539.889999999,
+      "ingresos": 26578779.630000003,
+      "costos_fijos": 39947143.01,
+      "costos_variables": 1621937.14,
       "personal": 0.0,
-      "costos": 349872015.77,
-      "ebitda": -106738030.77,
+      "costos": 41569080.15,
+      "ebitda": -14990300.519999996,
       "estructura": 0.0,
-      "ebitda_final": -106738030.77
+      "ebitda_final": -14990300.519999996
      }
     },
     "Parking": {
      "subunidades": {
       "Cubierto": {
-       "ingresos": 913750255.05,
-       "costos_fijos": 9385418.46,
+       "ingresos": 140533336.1,
+       "costos_fijos": 750000.0,
        "costos_variables": 0.0,
        "personal": 0.0,
-       "costos": 9385418.46,
-       "ebitda": 904364836.59,
+       "costos": 750000.0,
+       "ebitda": 139783336.1,
        "estructura": 0.0,
-       "ebitda_final": 904364836.59
+       "ebitda_final": 139783336.1
       },
       "Descubierto": {
-       "ingresos": 572954516.01,
+       "ingresos": 77295065.12,
+       "costos_fijos": 0.0,
+       "costos_variables": 0.0,
+       "personal": 0.0,
+       "costos": 0.0,
+       "ebitda": 77295065.12,
+       "estructura": 0.0,
+       "ebitda_final": 77295065.12
+      },
+      "Generico": {
+       "ingresos": 25685450.0,
+       "costos_fijos": 101565128.53,
+       "costos_variables": 17025879.08,
+       "personal": 50205655.23,
+       "costos": 118591007.61,
+       "ebitda": -143111212.84,
+       "estructura": 0.0,
+       "ebitda_final": -143111212.84
+      }
+     },
+     "total": {
+      "ingresos": 243513851.22,
+      "costos_fijos": 102315128.53,
+      "costos_variables": 17025879.08,
+      "personal": 50205655.23,
+      "costos": 119341007.61,
+      "ebitda": 73967188.38,
+      "estructura": 0.0,
+      "ebitda_final": 73967188.38
+     }
+    }
+   },
+   "controles": {
+    "avisos": [],
+    "casino_generico": {
+     "ingresos": 4.656612873077393e-10,
+     "costos_fijos": -0.07000017166137695,
+     "costos_variables": 0.03999997675418854,
+     "personal": 0.029999732971191406
+    },
+    "casino_generico_reparto": {
+     "Slots": 0.8153423020202492,
+     "Mesas": 0.18465769797975085
+    },
+    "estructura_total": 612735758.3000002,
+    "estructura_reparto": {
+     "Slots": 0.8124985105233167,
+     "Mesas": 0.18401363966208872,
+     "Poker": 0.002770102050759162,
+     "Bingo": 0.000717747763835445
+    },
+    "excluido_disco": {
+     "lineas": 0,
+     "resultado": 0.0
+    },
+    "sin_asignar": {
+     "lineas": 0,
+     "resultado": 0.0,
+     "ceco": []
+    },
+    "cuentas_sin_mapeo": {
+     "lineas": 0,
+     "importe_sap": 0.0,
+     "cuentas": []
+    },
+    "conciliacion": {
+     "resultado_bajada_mapeada": 3085615286.500001,
+     "resultado_unidades": 3085615286.500001,
+     "diferencia": 0.0
+    },
+    "totales_por_ledger": {
+     "0L": {
+      "count": 14688,
+      "sum": -3085615286.5
+     },
+     "ZC": {
+      "count": 9144,
+      "sum": 0.0
+     }
+    }
+   },
+   "detalle": {
+    "rubros": [
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      15458714
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      63737
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      4427199
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      72301
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      1009510
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      1620184
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      9697300
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      1114342
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      3864422
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      15127
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      97804
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      166397
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      1016645
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      682424
+     ],
+     [
+      "AA&BB",
+      "360 Express",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      45095291
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      8881511
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      150438
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      4498672
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      71791
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      858489
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      1038910
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      11293246
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      839820
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      2390797
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      274247
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      36244
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      101372
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      820854
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      415908
+     ],
+     [
+      "AA&BB",
+      "Circus",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      27256857
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      40453004
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      412644
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      27990541
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      4887674
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      11065844
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      6866602
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      68605148
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      6116214
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      10759919
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      1939065
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      511461
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      502464
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      391606
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      3239339
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      1992455
+     ],
+     [
+      "AA&BB",
+      "Hamelin",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      133934471
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      11832983
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      389604
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      6487309
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      142610
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      1753923
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      1525751
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      16544374
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      1009591
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      2971142
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      738552
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      142350
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      198835
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      1155195
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      726861
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      44743020
+     ],
+     [
+      "AA&BB",
+      "Jarana",
+      "I",
+      "OTROS INGRESOS",
+      "Ingresos Shows",
+      7419587
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      42845783
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      533852
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      36043780
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      716463
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      9061832
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      8472193
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      88425004
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      7338568
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      12700658
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      1785075
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      448456
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      548744
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      3570459
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      2402259
+     ],
+     [
+      "AA&BB",
+      "Remember",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      157878911
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      8888368
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      127466
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      7723144
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      143490
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      2070342
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      1958079
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      18190830
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      1670399
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      384594
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      303082
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      143511
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      6674
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      448451
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      501264
+     ],
+     [
+      "AA&BB",
+      "Site Vip",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      33165419
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      17478364
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      216671
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      11042974
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      239377
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      3010454
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      2543820
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      27151179
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      1902936
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      911828
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      639482
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      145792
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      29060
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      1190726
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      954176
+     ],
+     [
+      "AA&BB",
+      "Vip Slot",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      64917425
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      135852
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      35114
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      56271
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      300651
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      59052
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      2209487
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      100892
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      879451
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      68189
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      2338826
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      1496610
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "TASAS JUEGO",
+      6879897
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      204725
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      9724
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      32990
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      209040
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "REPARACION",
+      "ARRENDAMIENTOS Y CANONES",
+      4105
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      203297
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      124590
+     ],
+     [
+      "Casino",
+      "Bingo",
+      "I",
+      "INGRESOS BINGOS",
+      "Venta de Cartones Bingo",
+      8764200
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      1990640
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      45104300
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      798506
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      281567951
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      18337468
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      111162991
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      75383052
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      676951235
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      53791917
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      10013803
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      397515307
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "TASAS JUEGO",
+      391208851
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      2637270
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      1710677
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      18881434
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      57077851
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "REPARACION",
+      "ARRENDAMIENTOS Y CANONES",
+      924788
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      13716407
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      1010227
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      21733401
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      3523238
+     ],
+     [
+      "Casino",
+      "Mesas",
+      "I",
+      "INGRESOS MESAS",
+      "Ingresos Mesas",
+      2246934678
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      2523801
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      311911
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      2957
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      2564501
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      503704
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      6017760
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      860593
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      7501554
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      581640
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      4002992
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      6307794
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "TASAS JUEGO",
+      2706615
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      775632
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      95664
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      389959
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      14317977
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "REPARACION",
+      "ARRENDAMIENTOS Y CANONES",
+      35017
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      445149
+     ],
+     [
+      "Casino",
+      "Poker",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      38253
+     ],
+     [
+      "Casino",
+      "Poker",
+      "I",
+      "INGRESOS MESAS",
+      "Ingresos Torneo Poker",
+      33824875
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      54507557
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      218704034
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      9339835
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      563243955
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      57697083
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      244365921
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      164574494
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      1485622546
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      113232391
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      73505216
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      1774157166
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "TASAS JUEGO",
+      2136822120
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      29906166
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      32612760
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      345756737
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      247220728
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "REPARACION",
+      "ARRENDAMIENTOS Y CANONES",
+      4011089
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      218125223
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      4381664
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      195728508
+     ],
+     [
+      "Casino",
+      "Slots",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      29070250
+     ],
+     [
+      "Casino",
+      "Slots",
+      "I",
+      "INGRESOS MAQUINAS AZAR",
+      "Ingresos Máquinas de Azar",
+      9925551837
+     ],
+     [
+      "Casino",
+      "Slots",
+      "I",
+      "OTROS INGRESOS",
+      "Otros Ingresos",
+      -4379240
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      32999
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      7556859
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      4480437
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      51491637
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      21790804
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      14604382
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      136179018
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      9489603
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      242974046
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      1466013851
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "TASAS JUEGO",
+      1975379829
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      191661
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      6844350
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      2261963460
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      229609039
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      120797741
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      18931162
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      244464
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      740651
+     ],
+     [
+      "Casino Online",
+      "Casino Online y Deportivas",
+      "I",
+      "INGRESOS CASINO ONLINE",
+      "Ingresos Casino Online",
+      8285887995
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      63267
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      5176332
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      3810975
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      1228828
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      14086385
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      1297565
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      2249362
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      22701273
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "TASAS JUEGO",
+      28667054
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      53293
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      2377299
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      39690158
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      1223000
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      25875
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      140948
+     ],
+     [
+      "Casino Online",
+      "Poker Online",
+      "I",
+      "INGRESOS POKER ONLINE",
+      "Ingresos Poker Online",
+      127742916
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      42234934
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      379636
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      104932
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      20812114
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      7974687
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      4382378
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      46209693
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      15364860
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      6621913
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      2734289
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      -258184
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      280454
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      2135108
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      9322043
+     ],
+     [
+      "Hotel",
+      "AA&BB Hotel",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      126527725
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      27736849
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      11422835
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      4126464
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      66935265
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "GASTO DE PERSONAL",
+      "INDEMNIZACIONES",
+      148475
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      20275508
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      17269303
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      157231278
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      31144564
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      18824976
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      13765656
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      5095479
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      29255352
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "PUBLICIDAD",
+      "PUBLICIDAD",
+      5511409
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "REPARACION",
+      "ARRENDAMIENTOS Y CANONES",
+      2036525
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      25366532
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      313945
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      32754894
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      316397
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "I",
+      "INGRESOS HABITACIONES",
+      "Ingresos Habitaciones",
+      441624770
+     ],
+     [
+      "Hotel",
+      "Alojamiento",
+      "I",
+      "OTROS INGRESOS",
+      "Otros Ingresos Varios Hotel",
+      28308069
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "APROVISIONAMIENTOS",
+      "APROVISIONAMIENTOS",
+      114309987
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "ATENCIONES COMERCIALES",
+      "ATENCIONES COMERCIALES",
+      4309450
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      1389040
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      5141870
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      47540427
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      3279657
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      24875281
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      -26260845
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      5130543
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      1877840
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      236500
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      6756743
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      884440
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      11935127
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "I",
+      "INGRESOS GASTRONOMIA",
+      "Ingresos Gastronomía",
+      228949013
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "I",
+      "OTROS INGRESOS",
+      "Ingresos por Alquileres",
+      18938953
+     ],
+     [
+      "Hotel",
+      "Salones",
+      "I",
+      "OTROS INGRESOS",
+      "Otros Ingresos Varios Hotel",
+      57198940
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      2368403
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      11450973
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      1621937
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      1455275
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      12667295
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "SERVICIOS PROFESIONALES",
+      "SERVICIOS PROFESIONALES",
+      177254
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      6551584
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      5276360
+     ],
+     [
+      "Otros Negocios",
+      "Alquileres Locales",
+      "I",
+      "OTROS INGRESOS",
+      "Ingresos por Alquileres",
+      26578780
+     ],
+     [
+      "Parking",
+      "Cubierto",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      750000
+     ],
+     [
+      "Parking",
+      "Cubierto",
+      "I",
+      "INGRESOS DE PARKING",
+      "Ingresos de Parking",
+      140532336
+     ],
+     [
+      "Parking",
+      "Cubierto",
+      "I",
+      "OTROS INGRESOS",
+      "Otros Ingresos",
+      1000
+     ],
+     [
+      "Parking",
+      "Descubierto",
+      "I",
+      "INGRESOS DE PARKING",
+      "Ingresos de Parking",
+      77295065
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "CORREOS",
+      "CORREOS",
+      5065423
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "GASTO DE PERSONAL",
+      "CCSS",
+      13024668
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "GASTO DE PERSONAL",
+      "OTROS GASTOS SOCIALES",
+      2854839
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "GASTO DE PERSONAL",
+      "SAC",
+      2917600
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "GASTO DE PERSONAL",
+      "SUELDOS",
+      28381928
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "GASTO DE PERSONAL",
+      "VACACIONES",
+      3026621
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "IMPUESTOS FIJOS",
+      "OTROS IMPUESTOS",
+      24492242
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "IMPUESTOS VARIABLES",
+      "IAE",
+      15371211
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "LIMPIEZA",
+      "LIMPIEZA",
+      2920213
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "OTROS GASTOS OPERATIVOS",
+      "OTROS GASTOS OPERATIVOS",
+      -45764
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "PARTICIPACION TERCEROS",
+      "PARTICIPACION TERCEROS",
+      1654669
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "REPARACION",
+      "ARRENDAMIENTOS Y CANONES",
+      8615936
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "REPARACION",
+      "REPARACION",
+      14442135
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "SUMINISTROS",
+      "SUMINISTROS",
+      24398717
+     ],
+     [
+      "Parking",
+      "Generico",
+      "C",
+      "VIGILANCIA",
+      "VIGILANCIA",
+      21676226
+     ],
+     [
+      "Parking",
+      "Generico",
+      "I",
+      "INGRESOS DE PARKING",
+      "Ingresos de Parking",
+      25685450
+     ]
+    ],
+    "gerencias": {
+     "B": {
+      "Hotel": [
+       391642295,
+       170147988
+      ],
+      "Parking": [
+       0,
+       -1229
+      ]
+     },
+     "D": {
+      "AA&BB": [
+       15553137,
+       34381256
+      ],
+      "Casino": [
+       141801794,
+       5001518839
+      ],
+      "Casino Online": [
+       16776556,
+       4260437782
+      ],
+      "Hotel": [
+       1642164,
+       48095405
+      ],
+      "Otros Negocios": [
+       0,
+       13166344
+      ],
+      "Parking": [
+       99350,
+       56389432
+      ],
+      "Estructura": [
+       0,
+       120774411
+      ]
+     },
+     "E": {
+      "AA&BB": [
+       0,
+       8199
+      ],
+      "Casino": [
+       265422740,
+       2180129
+      ],
+      "Casino Online": [
+       6639639,
+       19124
+      ],
+      "Hotel": [
+       0,
+       100466
+      ],
+      "Otros Negocios": [
+       0,
+       13790
+      ],
+      "Parking": [
+       0,
+       29494
+      ],
+      "Estructura": [
+       0,
+       102058657
+      ]
+     },
+     "F": {
+      "AA&BB": [
+       12457077,
+       0
+      ],
+      "Casino": [
+       94823408,
+       0
+      ],
+      "Casino Online": [
+       4256407,
+       0
+      ],
+      "Hotel": [
+       7628181,
+       0
+      ],
+      "Parking": [
+       2221872,
+       0
+      ]
+     },
+     "H": {
+      "AA&BB": [
+       387066071,
+       154512711
+      ],
+      "Casino": [
+       140753094,
+       116734312
+      ],
+      "Casino Online": [
+       6946400,
+       0
+      ],
+      "Hotel": [
+       13366340,
+       194900
+      ],
+      "Parking": [
+       2557381,
+       0
+      ]
+     },
+     "I": {
+      "AA&BB": [
+       54967,
+       12073397
+      ],
+      "Casino": [
+       217496039,
+       98093425
+      ],
+      "Casino Online": [
+       21329,
+       121598578
+      ],
+      "Hotel": [
+       37777,
+       7967080
+      ],
+      "Otros Negocios": [
+       0,
+       11194002
+      ],
+      "Parking": [
+       7852,
+       11662539
+      ],
+      "Estructura": [
+       0,
+       179056628
+      ]
+     },
+     "J": {
+      "Casino": [
+       0,
+       3598895
+      ],
+      "Casino Online": [
+       0,
+       4353467
+      ],
+      "Hotel": [
+       0,
+       1064475
+      ],
+      "Estructura": [
+       0,
+       12559495
+      ]
+     },
+     "L": {
+      "Casino": [
+       349805729,
+       32718079
+      ],
+      "Casino Online": [
+       0,
+       881598
+      ],
+      "Otros Negocios": [
+       0,
+       5276360
+      ],
+      "Parking": [
+       10510936,
+       21676226
+      ],
+      "Estructura": [
+       0,
+       4340122
+      ]
+     },
+     "N": {
+      "Casino": [
+       794302426,
+       -66624652
+      ],
+      "Casino Online": [
+       24549024,
+       428019699
+      ],
+      "Parking": [
+       1462734,
+       0
+      ]
+     },
+     "O": {
+      "Casino": [
+       0,
+       2037200
+      ],
+      "Casino Online": [
+       199883689,
+       1576579026
+      ]
+     },
+     "P": {
+      "AA&BB": [
+       124556,
+       9023349
+      ],
+      "Casino": [
+       513549379,
+       348194757
+      ],
+      "Casino Online": [
+       48332,
+       10727223
+      ],
+      "Hotel": [
+       8939652,
+       89115142
+      ],
+      "Otros Negocios": [
+       0,
+       11918584
+      ],
+      "Parking": [
+       4165592,
+       35684623
+      ],
+      "Estructura": [
+       0,
+       73776736
+      ]
+     },
+     "R": {
+      "AA&BB": [
+       1986401,
+       0
+      ],
+      "Casino": [
+       162823256,
+       0
+      ],
+      "Casino Online": [
+       34155,
+       0
+      ],
+      "Hotel": [
+       208968,
+       0
+      ],
+      "Parking": [
+       12574,
+       0
+      ],
+      "Estructura": [
+       0,
+       44858984
+      ]
+     },
+     "T": {
+      "Casino": [
+       608114215,
+       433760034
+      ],
+      "Parking": [
+       29167365,
+       -45764
+      ]
+     },
+     "U": {
+      "Casino": [
+       72675815,
+       386797424
+      ],
+      "Casino Online": [
+       0,
+       30335581
+      ],
+      "Hotel": [
+       -7986,
+       5511409
+      ],
+      "Estructura": [
+       0,
+       74340070
+      ]
+     },
+     "V": {
+      "Casino": [
+       485151455,
+       26372072
+      ],
+      "Parking": [
+       0,
+       -6054314
+      ],
+      "Estructura": [
+       0,
+       47458
+      ]
+     },
+     "W": {
+      "Casino": [
+       20859129,
+       0
+      ],
+      "Hotel": [
+       18867125,
+       64398847
+      ],
+      "Estructura": [
+       0,
+       923196
+      ]
+     }
+    },
+    "estructura": {
+     "total": 612735758,
+     "por_rubro": [
+      [
+       "APROVISIONAMIENTOS",
+       "APROVISIONAMIENTOS",
+       6957995
+      ],
+      [
+       "ATENCIONES COMERCIALES",
+       "ATENCIONES COMERCIALES",
+       3523306
+      ],
+      [
+       "CORREOS",
+       "CORREOS",
+       13063537
+      ],
+      [
+       "IMPUESTOS FIJOS",
+       "OTROS IMPUESTOS",
+       60755641
+      ],
+      [
+       "IMPUESTOS VARIABLES",
+       "IAE",
+       521096
+      ],
+      [
+       "OTROS GASTOS OPERATIVOS",
+       "OTROS GASTOS OPERATIVOS",
+       121772511
+      ],
+      [
+       "PUBLICIDAD",
+       "PUBLICIDAD",
+       79471215
+      ],
+      [
+       "REPARACION",
+       "ARRENDAMIENTOS Y CANONES",
+       8243259
+      ],
+      [
+       "REPARACION",
+       "REPARACION",
+       229202405
+      ],
+      [
+       "SERVICIOS PROFESIONALES",
+       "SERVICIOS PROFESIONALES",
+       87199602
+      ],
+      [
+       "SUMINISTROS",
+       "SUMINISTROS",
+       2025192
+      ]
+     ],
+     "por_centro": {
+      "90000": 612735758
+     },
+     "por_gerencia": {
+      "D": 120774411,
+      "E": 102058657,
+      "I": 179056628,
+      "J": 12559495,
+      "L": 4340122,
+      "P": 73776736,
+      "R": 44858984,
+      "U": 74340070,
+      "V": 47458,
+      "W": 923196
+     },
+     "reparto": {
+      "Bingo": [
+       8764200,
+       439790
+      ],
+      "Mesas": [
+       2246934678,
+       112751737
+      ],
+      "Poker": [
+       33824875,
+       1697341
+      ],
+      "Slots": [
+       9921172597,
+       497846891
+      ]
+     }
+    },
+    "generico": {
+     "total": 0,
+     "reparto": {
+      "Slots": 0,
+      "Mesas": 0
+     }
+    }
+   }
+  }
+ },
+ "acumulado_anual": {
+  "2026": {
+   "hasta": "2026-10",
+   "unidades": {
+    "AA&BB": {
+     "subunidades": {
+      "360 Express": {
+       "ingresos": 396222326.42999995,
+       "costos_fijos": 23794618.14,
+       "costos_variables": 148098126.17,
+       "personal": 189260458.70999998,
+       "costos": 171892744.31,
+       "ebitda": 35069123.41,
+       "estructura": 0.0,
+       "ebitda_final": 35069123.41
+      },
+      "Circus": {
+       "ingresos": 281007689.5400001,
+       "costos_fijos": 20952416.689999998,
+       "costos_variables": 106701921.17999999,
+       "personal": 172390683.98000002,
+       "costos": 127654337.86999999,
+       "ebitda": -19037332.30999999,
+       "estructura": 0.0,
+       "ebitda_final": -19037332.30999999
+      },
+      "Comedor Personal": {
+       "ingresos": -2.9103830456733704e-11,
+       "costos_fijos": 0.05999999860068783,
+       "costos_variables": 2277798.1899999967,
+       "personal": 0.119999960064888,
+       "costos": 2277798.2499999953,
+       "ebitda": -2277798.3699999554,
+       "estructura": 0.0,
+       "ebitda_final": -2277798.3699999554
+      },
+      "Generico AA&BB Casino": {
+       "ingresos": 0.0,
+       "costos_fijos": 1.3900000071153045,
+       "costos_variables": 16298.750000002794,
+       "personal": 8.179999954998493,
+       "costos": 16300.14000000991,
+       "ebitda": -16308.319999964908,
+       "estructura": 0.0,
+       "ebitda_final": -16308.319999964908
+      },
+      "Generico AA&BB Complejo": {
+       "ingresos": 0.0,
+       "costos_fijos": -0.2399999947519973,
+       "costos_variables": 205098.8100000054,
+       "personal": 0.0,
+       "costos": 205098.57000001066,
+       "ebitda": -205098.57000001066,
+       "estructura": 0.0,
+       "ebitda_final": -205098.57000001066
+      },
+      "Hamelin": {
+       "ingresos": 1208971992.42,
+       "costos_fijos": 86499068.44,
+       "costos_variables": 431558308.4100001,
+       "personal": 1049892487.11,
+       "costos": 518057376.85,
+       "ebitda": -358977871.5400001,
+       "estructura": 0.0,
+       "ebitda_final": -358977871.5400001
+      },
+      "Jarana": {
+       "ingresos": 470517406.15000004,
+       "costos_fijos": 33842977.230000004,
+       "costos_variables": 141067723.8,
+       "personal": 234780971.42000002,
+       "costos": 174910701.03000003,
+       "ebitda": 60825733.7,
+       "estructura": 0.0,
+       "ebitda_final": 60825733.7
+      },
+      "Remember": {
+       "ingresos": 1299077757.06,
+       "costos_fijos": 94224473.61,
+       "costos_variables": 433999800.31999993,
+       "personal": 1272226308.0900002,
+       "costos": 528224273.93,
+       "ebitda": -501372824.9599999,
+       "estructura": 0.0,
+       "ebitda_final": -501372824.9599999
+      },
+      "Site Vip": {
+       "ingresos": 329381972.17,
+       "costos_fijos": 19041391.130000003,
+       "costos_variables": 92892224.46000001,
+       "personal": 289060436.13,
+       "costos": 111933615.58999999,
+       "ebitda": -71612079.55000001,
+       "estructura": 0.0,
+       "ebitda_final": -71612079.55000001
+      },
+      "Vip Slot": {
+       "ingresos": 470983968.64,
+       "costos_fijos": 34545100.54000001,
+       "costos_variables": 140209154.79000002,
+       "personal": 417177640.38,
+       "costos": 174754255.33,
+       "ebitda": -120947927.07000001,
+       "estructura": 0.0,
+       "ebitda_final": -120947927.07000001
+      }
+     },
+     "total": {
+      "ingresos": 4456163112.41,
+      "costos_fijos": 312900046.99,
+      "costos_variables": 1497026454.88,
+      "personal": 3624788994.12,
+      "costos": 1809926501.87,
+      "ebitda": -978552383.5799998,
+      "estructura": 0.0,
+      "ebitda_final": -978552383.5799998
+     }
+    },
+    "Casino": {
+     "subunidades": {
+      "Bingo": {
+       "ingresos": 90337950.0,
+       "costos_fijos": 31322152.85,
+       "costos_variables": 87451441.32000001,
+       "personal": 32361262.349999998,
+       "costos": 118773594.16999999,
+       "ebitda": -60796906.52,
+       "estructura": 4693876.267605965,
+       "ebitda_final": -65490782.78760596
+      },
+      "Mesas": {
+       "ingresos": 20467450825.530003,
+       "costos_fijos": 1174276480.5912066,
+       "costos_variables": 7947755198.776046,
+       "personal": 11704133193.951427,
+       "costos": 9122031679.36725,
+       "ebitda": -358714047.78867996,
+       "estructura": 1063750574.7336471,
+       "ebitda_final": -1422464622.522327
+      },
+      "Poker": {
+       "ingresos": 594340623.75,
+       "costos_fijos": 163832699.85000002,
+       "costos_variables": 180741796.66,
+       "personal": 263246676.60999998,
+       "costos": 344574496.51,
+       "ebitda": -13480549.37,
+       "estructura": 30020408.63296877,
+       "ebitda_final": -43500958.00296877
+      },
+      "Slots": {
+       "ingresos": 88261050101.69,
+       "costos_fijos": 8996120611.808702,
+       "costos_variables": 40526324027.37405,
+       "personal": 24871281311.798573,
+       "costos": 49522444639.18274,
+       "ebitda": 13867324150.70868,
+       "estructura": 4587225347.665777,
+       "ebitda_final": 9280098803.042898
+      }
+     },
+     "total": {
+      "ingresos": 109413179500.97,
+      "costos_fijos": 10365551945.099909,
+      "costos_variables": 48742272464.13009,
+      "personal": 36871022444.71001,
+      "costos": 59107824409.229996,
+      "ebitda": 13434332647.029997,
+      "estructura": 5685690207.299999,
+      "ebitda_final": 7748642439.729998
+     }
+    },
+    "Casino Online": {
+     "subunidades": {
+      "Casino Online y Deportivas": {
+       "ingresos": 70942884654.40001,
+       "costos_fijos": 5316110040.17,
+       "costos_variables": 48987186277.12,
+       "personal": 2070061549.65,
+       "costos": 54303296317.29,
+       "ebitda": 14569526787.460001,
+       "estructura": 0.0,
+       "ebitda_final": 14569526787.460001
+      },
+      "Poker Online": {
+       "ingresos": 1129725071.44,
+       "costos_fijos": 68656445.60000001,
+       "costos_variables": 805115200.3899999,
+       "personal": 232690496.06000003,
+       "costos": 873771645.9899999,
+       "ebitda": 23262929.389999993,
+       "estructura": 0.0,
+       "ebitda_final": 23262929.389999993
+      }
+     },
+     "total": {
+      "ingresos": 72072609725.84,
+      "costos_fijos": 5384766485.77,
+      "costos_variables": 49792301477.51,
+      "personal": 2302752045.71,
+      "costos": 55177067963.28001,
+      "ebitda": 14592789716.850002,
+      "estructura": 0.0,
+      "ebitda_final": 14592789716.850002
+     }
+    },
+    "Hotel": {
+     "subunidades": {
+      "AA&BB Hotel": {
+       "ingresos": 997685988.36,
+       "costos_fijos": 152960159.63,
+       "costos_variables": 406586924.06000006,
+       "personal": 703364558.45,
+       "costos": 559547083.69,
+       "ebitda": -265225653.77999997,
+       "estructura": 0.0,
+       "ebitda_final": -265225653.77999997
+      },
+      "Alojamiento": {
+       "ingresos": 3859923710.83,
+       "costos_fijos": 969068298.8500001,
+       "costos_variables": 776956530.02,
+       "personal": 2498164707.88,
+       "costos": 1746024828.8700001,
+       "ebitda": -384265825.91999984,
+       "estructura": 0.0,
+       "ebitda_final": -384265825.91999984
+      },
+      "Salones": {
+       "ingresos": 2181333459.87,
+       "costos_fijos": 277997220.69,
+       "costos_variables": 709176611.4000001,
+       "personal": 680953812.09,
+       "costos": 987173832.0900002,
+       "ebitda": 513205815.68999994,
+       "estructura": 0.0,
+       "ebitda_final": 513205815.68999994
+      }
+     },
+     "total": {
+      "ingresos": 7038943159.06,
+      "costos_fijos": 1400025679.17,
+      "costos_variables": 1892720065.48,
+      "personal": 3882483078.42,
+      "costos": 3292745744.65,
+      "ebitda": -136285664.00999984,
+      "estructura": 0.0,
+      "ebitda_final": -136285664.00999984
+     }
+    },
+    "Otros Negocios": {
+     "subunidades": {
+      "Alquileres Locales": {
+       "ingresos": 269712764.63,
+       "costos_fijos": 374550618.89,
+       "costos_variables": 16890477.03,
+       "personal": 0.0,
+       "costos": 391441095.91999996,
+       "ebitda": -121728331.28999999,
+       "estructura": 0.0,
+       "ebitda_final": -121728331.28999999
+      },
+      "Shows": {
+       "ingresos": 0.0,
+       "costos_fijos": 4.656612873077393e-10,
+       "costos_variables": -3.5288394428789616e-10,
+       "personal": 0.0,
+       "costos": 1.127773430198431e-10,
+       "ebitda": -1.127773430198431e-10,
+       "estructura": 0.0,
+       "ebitda_final": -1.127773430198431e-10
+      }
+     },
+     "total": {
+      "ingresos": 269712764.63,
+      "costos_fijos": 374550618.89,
+      "costos_variables": 16890477.029999997,
+      "personal": 0.0,
+      "costos": 391441095.91999996,
+      "ebitda": -121728331.28999999,
+      "estructura": 0.0,
+      "ebitda_final": -121728331.28999999
+     }
+    },
+    "Parking": {
+     "subunidades": {
+      "Cubierto": {
+       "ingresos": 1054283591.15,
+       "costos_fijos": 10135418.46,
+       "costos_variables": 0.0,
+       "personal": 0.0,
+       "costos": 10135418.46,
+       "ebitda": 1044148172.69,
+       "estructura": 0.0,
+       "ebitda_final": 1044148172.69
+      },
+      "Descubierto": {
+       "ingresos": 650249581.13,
        "costos_fijos": 29926801.11,
        "costos_variables": 0.0,
        "personal": 0.0,
        "costos": 29926801.11,
-       "ebitda": 543027714.9,
+       "ebitda": 620322780.02,
        "estructura": 0.0,
-       "ebitda_final": 543027714.9
+       "ebitda_final": 620322780.02
       },
       "Generico": {
-       "ingresos": 89247833.02999999,
-       "costos_fijos": 883353194.99,
-       "costos_variables": 112217102.02000001,
-       "personal": 389015922.39000005,
-       "costos": 995570297.01,
-       "ebitda": -1295338386.3700001,
+       "ingresos": 114933283.02999999,
+       "costos_fijos": 984918323.52,
+       "costos_variables": 129242981.10000001,
+       "personal": 439221577.62000006,
+       "costos": 1114161304.62,
+       "ebitda": -1438449599.21,
        "estructura": 0.0,
-       "ebitda_final": -1295338386.3700001
+       "ebitda_final": -1438449599.21
       }
      },
      "total": {
-      "ingresos": 1575952604.09,
-      "costos_fijos": 922665414.56,
-      "costos_variables": 112217102.02000001,
-      "personal": 389015922.39000005,
-      "costos": 1034882516.5800002,
-      "ebitda": 152054165.11999992,
+      "ingresos": 1819466455.31,
+      "costos_fijos": 1024980543.0899999,
+      "costos_variables": 129242981.10000001,
+      "personal": 439221577.62000006,
+      "costos": 1154223524.19,
+      "ebitda": 226021353.4999999,
       "estructura": 0.0,
-      "ebitda_final": 152054165.11999992
+      "ebitda_final": 226021353.4999999
      }
     }
    }
